@@ -1,0 +1,106 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SmartEdge Solutions - Freelance Services</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+      background: #f9f9f9;
+      color: #333;
+    }
+    header {
+      background: #004aad;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2rem;
+    }
+    header p {
+      margin: 5px 0;
+      font-style: italic;
+    }
+    nav {
+      text-align: center;
+      margin: 20px 0;
+    }
+    nav a {
+      text-decoration: none;
+      color: #004aad;
+      margin: 0 10px;
+      font-weight: bold;
+    }
+    section {
+      max-width: 800px;
+      margin: auto;
+      padding: 20px;
+      background: white;
+      margin-bottom: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    h2 {
+      color: #004aad;
+    }
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #333;
+      color: white;
+      font-size: 0.9rem;
+    }
+    .btn {
+      display: inline-block;
+      padding: 10px 20px;
+      background: #004aad;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      margin-top: 10px;
+    }
+    .btn:hover {
+      background: #0066ff;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>SmartEdge Solutions</h1>
+    <p>Helping businesses grow with content, design, and digital solutions</p>
+  </header>  <nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#blog">Blog</a>
+    <a href="#contact">Contact</a>
+  </nav>  <section id="about">
+    <h2>About Me</h2>
+    <p>Hello 👋 My name is Josupo. I provide professional freelance services to help businesses and individuals save time, build an online presence, and grow their brands. With a focus on fast delivery and high-quality results, I make freelancing simple and effective for my clients.</p>
+  </section>  <section id="services">
+    <h2>My Services</h2>
+    <ul>
+      <li>✍️ Blog Writing & Content Creation</li>
+      <li>📱 Social Media Posts & Captions</li>
+      <li>🌐 Translation (English ↔ Tok Pisin / other languages)</li>
+      <li>📊 Virtual Assistance & Research</li>
+    </ul>
+    <a href="#contact" class="btn">Hire Me</a>
+  </section>  <section id="blog">
+    <h2>Latest Blog Post</h2>
+    <h3>How Freelancers Can Build a Strong Brand</h3>
+    <p>In today’s digital age, your brand is your reputation. A clear identity, consistent visuals, and professional communication can make you stand out in a crowded market. Always define your niche, choose a simple brand name, and maintain a consistent voice when dealing with clients.</p>
+    <a href="#contact" class="btn">Work With Me</a>
+  </section>  <section id="contact">
+    <h2>Contact Me</h2>
+    <p>📧 Email: <a href="mailto:smartedgefreelance@gmail.com">smartedgefreelance@gmail.com</a></p>
+    <p>🌍 Facebook: <a href="https://facebook.com" target="_blank">Facebook Page</a></p>
+  </section>  <footer>
+    <p>&copy; 2025 SmartEdge Solutions | Designed with ❤️ using ChatGPT</p>
+  </footer>
+</body>
+</html>
